@@ -133,4 +133,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/rudra201357/DSA/tree/master/0059-spiral-matrix-ii) |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/rudra201357/DSA/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
+## Union-Find
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/rudra201357/DSA/tree/master/2076-process-restricted-friend-requests) |
+## Graph Theory
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/rudra201357/DSA/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->
