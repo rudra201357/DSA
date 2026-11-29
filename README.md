@@ -142,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/rudra201357/DSA/tree/master/0023-merge-k-sorted-lists) |
 | [2231-largest-number-after-digit-swaps-by-parity](https://github.com/rudra201357/DSA/tree/master/2231-largest-number-after-digit-swaps-by-parity) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/rudra201357/DSA/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Matrix
@@ -157,4 +158,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2076-process-restricted-friend-requests](https://github.com/rudra201357/DSA/tree/master/2076-process-restricted-friend-requests) |
+## Linked List
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/rudra201357/DSA/tree/master/0023-merge-k-sorted-lists) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/rudra201357/DSA/tree/master/0023-merge-k-sorted-lists) |
+## Merge Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/rudra201357/DSA/tree/master/0023-merge-k-sorted-lists) |
+## Tournament Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/rudra201357/DSA/tree/master/0023-merge-k-sorted-lists) |
 <!---LeetCode Topics End-->
