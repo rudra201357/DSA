@@ -1,0 +1,17 @@
+class Solution {
+public:
+    int minimumSum(vector<int>& nums) {
+        int ans=-1;
+        for(int i=0;i<nums.size();i++){
+            for(int j=i+1;j<nums.size();j++){
+                for(int k=j+1;k<nums.size();k++){
+                    if(nums[i]<nums[j] && nums[k]<nums[j]){
+                        if(ans==-1) ans= nums[i]+nums[j]+nums[k];
+                        else ans= min(ans,(nums[i]+nums[j]+nums[k]));
+                    }
+                }
+            }
+        }
+        return ans;
+    }
+};
