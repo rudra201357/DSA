@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2607-make-k-subarray-sums-equal](https://github.com/rudra201357/DSA/tree/master/2607-make-k-subarray-sums-equal) |
 | [2615-sum-of-distances](https://github.com/rudra201357/DSA/tree/master/2615-sum-of-distances) |
 | [2908-minimum-sum-of-mountain-triplets-i](https://github.com/rudra201357/DSA/tree/master/2908-minimum-sum-of-mountain-triplets-i) |
+| [2909-minimum-sum-of-mountain-triplets-ii](https://github.com/rudra201357/DSA/tree/master/2909-minimum-sum-of-mountain-triplets-ii) |
 | [3065-minimum-operations-to-exceed-threshold-value-i](https://github.com/rudra201357/DSA/tree/master/3065-minimum-operations-to-exceed-threshold-value-i) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/rudra201357/DSA/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/rudra201357/DSA/tree/master/3471-find-the-largest-almost-missing-integer) |
@@ -119,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2615-sum-of-distances](https://github.com/rudra201357/DSA/tree/master/2615-sum-of-distances) |
+| [2909-minimum-sum-of-mountain-triplets-ii](https://github.com/rudra201357/DSA/tree/master/2909-minimum-sum-of-mountain-triplets-ii) |
 ## Bit Manipulation
 |  |
 | ------- |
