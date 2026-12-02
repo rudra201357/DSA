@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/rudra201357/DSA/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0287-find-the-duplicate-number](https://github.com/rudra201357/DSA/tree/master/0287-find-the-duplicate-number) |
 | [0922-sort-array-by-parity-ii](https://github.com/rudra201357/DSA/tree/master/0922-sort-array-by-parity-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/rudra201357/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/rudra201357/DSA/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
 | [1995-count-special-quadruplets](https://github.com/rudra201357/DSA/tree/master/1995-count-special-quadruplets) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/rudra201357/DSA/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/rudra201357/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1446-consecutive-characters](https://github.com/rudra201357/DSA/tree/master/1446-consecutive-characters) |
 | [1869-longer-contiguous-segments-of-ones-than-zeros](https://github.com/rudra201357/DSA/tree/master/1869-longer-contiguous-segments-of-ones-than-zeros) |
 | [2351-first-letter-to-appear-twice](https://github.com/rudra201357/DSA/tree/master/2351-first-letter-to-appear-twice) |
@@ -63,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/rudra201357/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1995-count-special-quadruplets](https://github.com/rudra201357/DSA/tree/master/1995-count-special-quadruplets) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/rudra201357/DSA/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2351-first-letter-to-appear-twice](https://github.com/rudra201357/DSA/tree/master/2351-first-letter-to-appear-twice) |
@@ -102,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0018-4sum](https://github.com/rudra201357/DSA/tree/master/0018-4sum) |
 | [0922-sort-array-by-parity-ii](https://github.com/rudra201357/DSA/tree/master/0922-sort-array-by-parity-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/rudra201357/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [2231-largest-number-after-digit-swaps-by-parity](https://github.com/rudra201357/DSA/tree/master/2231-largest-number-after-digit-swaps-by-parity) |
 | [2607-make-k-subarray-sums-equal](https://github.com/rudra201357/DSA/tree/master/2607-make-k-subarray-sums-equal) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/rudra201357/DSA/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -165,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/rudra201357/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [2076-process-restricted-friend-requests](https://github.com/rudra201357/DSA/tree/master/2076-process-restricted-friend-requests) |
 ## Graph Theory
 |  |
@@ -206,4 +211,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/rudra201357/DSA/tree/master/1201-ugly-number-iii) |
+## Depth-First Search
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/rudra201357/DSA/tree/master/1202-smallest-string-with-swaps) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/rudra201357/DSA/tree/master/1202-smallest-string-with-swaps) |
 <!---LeetCode Topics End-->
