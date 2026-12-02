@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0018-4sum](https://github.com/rudra201357/DSA/tree/master/0018-4sum) |
 | [0027-remove-element](https://github.com/rudra201357/DSA/tree/master/0027-remove-element) |
+| [0039-combination-sum](https://github.com/rudra201357/DSA/tree/master/0039-combination-sum) |
 | [0059-spiral-matrix-ii](https://github.com/rudra201357/DSA/tree/master/0059-spiral-matrix-ii) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/rudra201357/DSA/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0287-find-the-duplicate-number](https://github.com/rudra201357/DSA/tree/master/0287-find-the-duplicate-number) |
@@ -222,4 +223,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/rudra201357/DSA/tree/master/1202-smallest-string-with-swaps) |
+## Backtracking
+|  |
+| ------- |
+| [0039-combination-sum](https://github.com/rudra201357/DSA/tree/master/0039-combination-sum) |
 <!---LeetCode Topics End-->
