@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/rudra201357/DSA/tree/master/0059-spiral-matrix-ii) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/rudra201357/DSA/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0287-find-the-duplicate-number](https://github.com/rudra201357/DSA/tree/master/0287-find-the-duplicate-number) |
+| [0697-degree-of-an-array](https://github.com/rudra201357/DSA/tree/master/0697-degree-of-an-array) |
 | [0922-sort-array-by-parity-ii](https://github.com/rudra201357/DSA/tree/master/0922-sort-array-by-parity-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/rudra201357/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/rudra201357/DSA/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/rudra201357/DSA/tree/master/0013-roman-to-integer) |
+| [0697-degree-of-an-array](https://github.com/rudra201357/DSA/tree/master/0697-degree-of-an-array) |
 | [1202-smallest-string-with-swaps](https://github.com/rudra201357/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1995-count-special-quadruplets](https://github.com/rudra201357/DSA/tree/master/1995-count-special-quadruplets) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/rudra201357/DSA/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
