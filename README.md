@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2399-check-distances-between-same-letters](https://github.com/rudra201357/DSA/tree/master/2399-check-distances-between-same-letters) |
 | [3438-find-valid-pair-of-adjacent-digits-in-string](https://github.com/rudra201357/DSA/tree/master/3438-find-valid-pair-of-adjacent-digits-in-string) |
 | [3527-find-the-most-common-response](https://github.com/rudra201357/DSA/tree/master/3527-find-the-most-common-response) |
+| [3884-first-matching-character-from-both-ends](https://github.com/rudra201357/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Hash Table
 |  |
 | ------- |
@@ -128,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2200-find-all-k-distant-indices-in-an-array](https://github.com/rudra201357/DSA/tree/master/2200-find-all-k-distant-indices-in-an-array) |
 | [2367-number-of-arithmetic-triplets](https://github.com/rudra201357/DSA/tree/master/2367-number-of-arithmetic-triplets) |
 | [2460-apply-operations-to-an-array](https://github.com/rudra201357/DSA/tree/master/2460-apply-operations-to-an-array) |
+| [3884-first-matching-character-from-both-ends](https://github.com/rudra201357/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Simulation
 |  |
 | ------- |
